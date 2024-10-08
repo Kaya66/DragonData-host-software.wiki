@@ -26,7 +26,7 @@ System: Node.JS
 
 
 ### View: (Client rendered Webpage)
-System: React.JS
+System: React.JS, svelte? 
 * w3.css for first implementation
 * Client facing features:
     * List entire table of dictionary words
