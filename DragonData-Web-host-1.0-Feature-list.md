@@ -34,5 +34,4 @@ System: React.JS, svelte?
     * Table can be backed up (by logged in user)
     * Items can be individually edited, deleted, or added
     * Items can be bulk added or deleted.
-    * Login Will save a cookie of hashed credentials. This will be sent with every request to the api to compare against credentials and user permissions.
 
