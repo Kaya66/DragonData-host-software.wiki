@@ -1,17 +1,17 @@
 ## Topology:
-* MVC, (Model, View, Controller)
+* 3 tier architecture focusing on security while using a MERN stack as the basis. 
 * Mysql VM (local network access only, information exchange mediated by API on separate system)
 * API VM (Node.JS, Exposed to the Internet, Mediates information exchange between MySQL DB and clients)
 * Web Client (React.JS The end user intractable website that makes requests to the API for information) 
 
-### Model: (Local network only virtual machine)
+### Database: (Local network only virtual machine)
 * System: MySQL
 * Databases: WebData, Useraccounts
-* WebData table: TBA
+* WebData table: 
 * User Accounts: Username, Hashed password
 
 
-### Controller: (Network exposed Virtual Machine)
+### API: (Network exposed Virtual Machine)
 System: Node.JS 
 * Allows management login
 * Login allows crud operations on dicitonary and alphabet
@@ -24,8 +24,7 @@ System: Node.JS
     * Client will send a request (post, get, etc) to the api and the api will send back a json object containing the requested information.
 
 
-
-### View: (Client rendered Webpage)
+### View:
 System: React.JS, svelte? 
 * w3.css for first implementation
 * Client facing features:
